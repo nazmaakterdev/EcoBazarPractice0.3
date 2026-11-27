@@ -1,0 +1,209 @@
+/* *header bottom */
+/* ==================== Mobile & Tablet Header Fix ==================== */
+@media (max-width: 991.98px) {
+  /* Header Top Mobile Alignment */
+  header .headerTop {
+    padding: 8px 10px;
+    text-align: center;
+  }
+
+  header .headerTop .address {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  header .headerTop p {
+    font-size: 11px;
+  }
+
+  /* Header Middle Mobile Alignment */
+  header .headerMiddle {
+    padding: 12px 0;
+  }
+
+  header .headerMiddle .headerLogo img {
+    max-height: 36px;
+    width: auto;
+  }
+
+  header .headerMiddle .carts ul {
+    justify-content: flex-end;
+    margin-bottom: 0;
+  }
+
+  header .headerMiddle .searchField {
+    max-width: 100%;
+    margin-top: 8px;
+  }
+
+  /* Mobile Bottom Sticky Bar Fix */
+  .smFooter {
+    z-index: 1045;
+    padding: 8px 0;
+  }
+
+  .smFooter .smNavMenu img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    margin-bottom: 2px;
+  }
+
+  .smFooter .smNavMenu a p {
+    font-size: 11px;
+  }
+
+  /* Prevent bottom sticky menu from hiding the footer copyright */
+  body {
+    padding-bottom: 65px;
+  }
+}
+
+@media (max-width: 991.98px){
+
+  #banner .slide .bannerImg .offerCard{
+    width: 80px;
+    height: 80px;
+   top: 0;
+    right: 10px;
+  }
+  #banner .slide .bannerImg .offerCard p{
+    font-size: 14px;
+  }
+  #banner .slide .bannerImg .offerCard span{
+    font-size: 25px;
+  }
+  #banner .slide .bannerText h2{
+    font-size: 40px;
+
+   }
+   #banner .slide .bannerText p{
+
+font-size: 12px;
+
+margin: 15px 0 20px 0;
+}
+#banner .slide .bannerText .shopBtn{
+  margin-bottom: 25px;
+}
+#banner .slide .row {
+    justify-content: center;
+    align-items: center;
+  }
+  #banner .slide .bannerText {
+    text-align: center;
+  }
+  #banner .slide .bannerImg {
+    text-align: center;
+  }
+  #service .serviceFeatures {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        transform: none;
+
+        width: 90%;
+        height: auto;
+        margin: 30px auto 0;
+
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0;
+    }
+    #service .serviceFeatures{
+      margin-bottom: 30px;
+    }
+
+
+    #service .featureItem {
+        .serviceFeatures .featureItem
+     {
+       width: 50%;
+        height: 222px;
+    }
+    } 
+     #products {
+        padding: 0 0 30px;
+    }
+
+    #products .heading {
+        text-align: center;
+        font-size: 23px;
+        
+    }
+
+    #products .productNav {
+        padding: 15px 0;
+    }
+
+    #products .productNav ul {
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+
+    #products .productNav ul li {
+        padding: 0 15px;
+    }
+
+    #products .productNav ul li a {
+        font-size: 10px;
+    }
+
+    #products .productNav li {
+        padding: 0 6px;
+    }
+    #deal .deal-content .heading{
+      font-size: 28px;
+      margin-bottom: 14px;
+    }
+    #deal .deal-content{
+      text-align: center;
+    } 
+      #deal {
+    padding: 40px 0;
+  }
+
+  #deal .deal-img {
+    margin-bottom: 30px;
+  }
+
+  #deal .deal-content {
+    margin-bottom: 30px;
+  }
+
+  #deal .deal-content .countdown {
+    justify-content: center;
+    gap: 15px;
+  }
+  #exploreOurCateg .categoryCard2{
+  margin: 14px 0;
+}
+#featurs .heading{
+  font-size: 30px; ;
+}
+#featurs .multiple-featurs .featursCard{
+  
+  justify-content: center;
+  align-items: center;
+}
+#testimonial{
+  padding-top: 40px;
+}
+#testimonial .heading{
+  font-size: 30px;
+}
+ #footer .newsLetter {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    #footer .footerEmail form {
+        margin: 0 auto; 
+    }
+    #footer .middleFooter .col-md-6 {
+        margin-bottom: 30px;
+    }
+
+   }
+/* *header bottom *
