@@ -1,0 +1,1301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>EcoBazar – Fresh Fruits & Vegetables Delivered Online</title>
+    <meta name="title" content="EcoBazar" />
+    <meta name="description" content="EcoBazar sells fresh vegetables and fruits online."
+    />
+    <meta name="keywords" content="apple, mango, sugar" />
+    <meta name="author" content="CH FDL - MASTER" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="shortcut icon"href="./assets/images/favIcon.png" type="image/x-icon"
+    />
+    <!-- *Css link start -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./assets/css/slick.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/venobox/1.9.3/venobox.min.css">
+   <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+    <!-- *Css link end-->
+  </head>
+  <body>
+    <!-- * Header section start -->
+   <header>
+  <div class="headerTop">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Left Store Location -->
+        <div class="headerTopLeft col-lg-8 d-flex justify-content-center justify-content-lg-start">
+          <div class="d-flex address">
+            <span class="iconify-icon me-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 512 512">
+                <path d="M0 0h512v512H0z" fill="none" />
+                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"
+                  d="M256 48c-79.5 0-144 61.39-144 137c0 87 96 224.87 131.25 272.49a15.77 15.77 0 0 0 25.5 0C304 409.89 400 272.07 400 185c0-75.61-64.5-137-144-137" />
+                <circle cx="256" cy="192" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" />
+              </svg>
+            </span>
+            <p class="mb-0">Store Location: Lincoln- 344, Illinois, Chicago, USA</p>
+          </div>
+        </div>
+
+        <!-- Right Currency, Language & Auth Links -->
+        <div class="headerTopRight col-lg-4 d-none d-lg-block text-end">
+          <ul class="mb-0 list-unstyled">
+            <li>
+              <select id="languageSelect" aria-label="Language">
+                <option value="ENG" selected>ENG</option>
+                <option value="BN">BN</option>
+              </select>
+            </li>
+            <li class="ms-3">
+              <select id="currencySelect" aria-label="Currency">
+                <option value="BDT" selected>BDT (৳)</option>
+                <option value="USD">USD ($)</option>
+              </select>
+            </li>
+            <li class="divider mx-3">|</li>
+            <li><a href="#" id="signInBtn">SIGN IN</a></li>
+            <li class="divider mx-1">/</li>
+            <li><a href="#" id="signUpBtn">SIGN UP</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- *header top end  -->
+<!-- Header Middle Start -->
+<div class="headerMiddle">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Logo -->
+      <div class="headerLogo col-10 col-lg-3 order-1 order-lg-1">
+        <a href="index.html">
+          <img src="./assets/images/EcobazarLogo.png" alt="Ecobazar">
+        </a>
+      </div>
+
+      <!-- Live Search Bar -->
+      <div class="searchBar my-2 my-lg-0 col-12 col-lg-6 order-3 order-lg-2">
+        <div class="searchField position-relative">
+          <form id="globalSearchForm" autocomplete="off">
+            <div class="searchInput">
+              <input type="text" id="globalSearchInput" placeholder="Search for fresh fruits, vegetables...">
+              <span class="iconify-icon searchIcon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                  <path d="M0 0h24v24H0z" fill="none" />
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m17 17l4 4M3 11a8 8 0 1 0 16 0a8 8 0 0 0-16 0" />
+                </svg>
+              </span>
+            </div>
+            <button type="submit">Search</button>
+          </form>
+          <!-- Live Search Dropdown Results -->
+          <div id="liveSearchResults" class="live-search-dropdown shadow-sm"></div>
+        </div>
+      </div>
+
+      <!-- Wishlist & Shopping Cart -->
+      <div class="carts col-2 col-lg-3 order-2 order-lg-3">
+        <ul class="d-flex align-items-center justify-content-end gap-3 mb-0 list-unstyled">
+          <li class="d-none d-lg-block">
+            <a href="#" title="Wishlist">
+              <span class="iconify-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32px" height="32px" viewBox="0 0 24 24">
+                  <path d="M0 0h24v24H0z" fill="none" />
+                  <path fill="currentColor" fill-rule="evenodd" d="M5.624 4.424C3.965 5.182 2.75 6.986 2.75 9.137c0 2.197.9 3.891 2.188 5.343c1.063 1.196 2.349 2.188 3.603 3.154q.448.345.885.688c.526.415.995.778 1.448 1.043s.816.385 1.126.385s.674-.12 1.126-.385c.453-.265.922-.628 1.448-1.043q.437-.344.885-.687c1.254-.968 2.54-1.959 3.603-3.155c1.289-1.452 2.188-3.146 2.188-5.343c0-2.15-1.215-3.955-2.874-4.713c-1.612-.737-3.778-.542-5.836 1.597a.75.75 0 0 1-1.08 0C9.402 3.882 7.236 3.687 5.624 4.424M12 4.46C9.688 2.39 7.099 2.1 5 3.059C2.786 4.074 1.25 6.426 1.25 9.138c0 2.665 1.11 4.699 2.567 6.339c1.166 1.313 2.593 2.412 3.854 3.382q.43.33.826.642c.513.404 1.063.834 1.62 1.16s1.193.59 1.883.59s1.326-.265 1.883-.59c.558-.326 1.107-.756 1.62-1.16q.396-.312.826-.642c1.26-.97 2.688-2.07 3.854-3.382c1.457-1.64 2.567-3.674 2.567-6.339c0-2.712-1.535-5.064-3.75-6.077c-2.099-.96-4.688-.67-7 1.399" clip-rule="evenodd" />
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li class="cartDivider d-none d-lg-block text-muted">|</li>
+          <li class="d-none d-lg-block">
+            <div class="d-flex align-items-center gap-2">
+              <div class="cartIcon">
+                <a href="#">
+                  <span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32px" height="32px" viewBox="0 0 24 24">
+                      <path d="M0 0h24v24H0z" fill="none" />
+                      <g fill="none" stroke="currentColor">
+                        <path stroke-linecap="round" d="M8 12V8a4 4 0 1 1 8 0v4" />
+                        <path d="M3.694 12.668c.145-1.741.218-2.611.792-3.14S5.934 9 7.681 9h8.639c1.746 0 2.62 0 3.194.528s.647 1.399.792 3.14l.514 6.166c.084 1.013.126 1.52-.17 1.843c-.298.323-.806.323-1.824.323H5.174c-1.017 0-1.526 0-1.823-.323s-.255-.83-.17-1.843z" />
+                      </g>
+                    </svg>
+                  </span>
+                </a>
+                <span class="cartQty">0</span>
+              </div>
+              <div class="cartText">
+                <p class="mb-0">Shopping cart:</p>
+                <span>৳0.00</span>
+              </div>
+            </div>
+          </li>
+          <li class="menuIcon d-block d-lg-none">
+            <a data-bs-toggle="offcanvas" href="#mobileDeviceMenu" role="button" aria-controls="mobileDeviceMenu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32px" height="32px" viewBox="0 0 24 24">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path fill="currentColor" d="M16 18v2H5v-2zm5-7v2H3v-2zm-2-7v2H8V4z" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Header Middle End -->
+
+<!-- Mobile Offcanvas Menu Start -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileDeviceMenu" aria-labelledby="mobileMenuLabel">
+  <div class="offcanvas-header border-bottom">
+    <img id="mobileMenuLabel" src="./assets/images/EcobazarLogo.png" alt="Ecobazar" style="max-height: 36px;">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="list-unstyled">
+      <li class="mb-2 pb-2 border-bottom">
+        <div class="d-flex align-items-center gap-2">
+          <i class="bi bi-list fs-5"></i>
+          <h6 class="sidebar mb-0">All Categories</h6>
+        </div>
+      </li>
+      <li><a href="index.html"><i class="bi bi-house-door"></i> Home</a></li>
+      <li><a href="shop.html"><i class="bi bi-shop"></i> Shop</a></li>
+      <li><a href="#"><i class="bi bi-file-earmark-text"></i> Pages</a></li>
+      <li><a href="#"><i class="bi bi-journal-text"></i> Blog</a></li>
+      <li><a href="#"><i class="bi bi-info-circle"></i> About Us</a></li>
+      <li><a href="#"><i class="bi bi-telephone"></i> Contact Us</a></li>
+    </ul>
+  </div>
+</div>
+<!-- Mobile Offcanvas Menu End -->
+  <!-- *header bottom start  -->
+      <div class="headerBottomShop d-none d-lg-block">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="navMenu col-lg-9 col-12">
+        <ul class="d-flex gap-4 align-items-center">
+          <!-- ১. HOME DROPDOWN -->
+          <li class="dropdown-item-custom">
+            <a href="./index.html">
+              Home 
+              <svg class="dropdown-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <ul class="dropdown-menu-custom">
+              <li><a href="./index.html">Home Grocery</a></li>
+              <li><a href="#">Home Electronics</a></li>
+              <li><a href="#">Home Fashion</a></li>
+            </ul>
+          </li>
+
+          <!-- ২. SHOP DROPDOWN -->
+          <li class="dropdown-item-custom">
+            <a class="active" href="./shop.html">
+              Shop 
+              <svg class="dropdown-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <ul class="dropdown-menu-custom">
+              <li><a href="./shop.html">Shop Grid</a></li>
+              <li><a href="#">Product Details</a></li>
+              <li><a href="#">Cart Page</a></li>
+              <li><a href="#">Checkout</a></li>
+            </ul>
+          </li>
+
+          <!-- ৩. PAGES DROPDOWN -->
+          <li class="dropdown-item-custom">
+            <a href="#">
+              Pages 
+              <svg class="dropdown-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <ul class="dropdown-menu-custom">
+              <li><a href="#">Our Team</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">404 Page</a></li>
+            </ul>
+          </li>
+
+          <!-- ৪. BLOG DROPDOWN -->
+          <li class="dropdown-item-custom">
+            <a href="./blog.html">
+              Blog 
+              <svg class="dropdown-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <ul class="dropdown-menu-custom">
+              <li><a href="./blog.html">Blog Grid</a></li>
+              <li><a href="#">Blog Details</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="tel col-lg-3 col-12">
+        <a href="tel:+8801815 555-0114">
+          <span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://w3.org">
+            <path d="M13.811 1.58928C15.2944 1.98824 16.6469 2.76995 17.7331 3.85612C18.8192 4.94229 19.601 6.29479 19.9999 7.77815" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12.9058 4.97115C13.7956 5.21053 14.6069 5.67949 15.2585 6.33106C15.91 6.98263 16.379 7.79395 16.6184 8.68377" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M6.49 10.866C7.39738 12.7217 8.9013 14.2192 10.7609 15.1185C10.897 15.183 11.0477 15.2109 11.1979 15.1994C11.3481 15.1879 11.4928 15.1374 11.6175 15.0529L14.3562 13.2277C14.4772 13.1469 14.6164 13.0975 14.7612 13.0841C14.9061 13.0707 15.052 13.0935 15.1857 13.1507L20.3089 15.3469C20.4829 15.4208 20.6282 15.5493 20.7229 15.7129C20.8176 15.8766 20.8565 16.0666 20.8339 16.2543C20.6717 17.5212 20.0534 18.6857 19.0946 19.5296C18.1358 20.3736 16.9023 20.8392 15.625 20.8393C11.6799 20.8393 7.89639 19.2721 5.10679 16.4825C2.31718 13.6929 0.75 9.90937 0.75 5.96428C0.750118 4.68707 1.21574 3.45369 2.05971 2.49505C2.90367 1.53641 4.0681 0.918242 5.335 0.756277C5.52271 0.733639 5.71269 0.772597 5.87634 0.867284C6.03999 0.96197 6.16845 1.10726 6.24238 1.28128L8.44037 6.40878C8.4969 6.54126 8.51985 6.68565 8.50718 6.82913C8.49451 6.97261 8.44662 7.11075 8.36775 7.23128L6.54775 10.012C6.46515 10.1373 6.41641 10.2817 6.40629 10.4314C6.39617 10.5811 6.42501 10.7308 6.49 10.866V10.866Z" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg></span> 
+          <span>(219) 555-0114</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <!-- *header bottom end-->
+    </header>
+     <!-- *Sm Nav Menu start -->
+    <!-- Mobile Bottom Fixed Navigation Menu (.smFooter) -->
+<div class="smFooter d-block d-lg-none">
+  <div class="container">
+    <div class="d-flex justify-content-around align-items-center">
+      <div class="smNavMenu">
+        <a class="active" href="index.html">
+          <img src="./assets/images/smFooter/home.png" alt="home">
+          <p class="mb-0">Home</p>
+        </a>
+      </div>
+      <div class="smNavMenu">
+        <a href="shop.html">
+          <img src="./assets/images/smFooter/shop.png" alt="shop">
+          <p class="mb-0">Shop</p>
+        </a>
+      </div>
+      <div class="smNavMenu">
+        <a href="#">
+          <img src="./assets/images/smFooter/wishlist.png" alt="wishlist">
+          <p class="mb-0">Wish List</p>
+        </a>
+      </div>
+      <div class="smNavMenu">
+        <a href="#">
+          <img src="./assets/images/smFooter/account.png" alt="account">
+          <p class="mb-0">Account</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <!-- *Sm Nav Menu end -->
+    <!-- * Header section end -->
+
+    <!-- * main section start -->
+    <main>
+     
+<!-- Breadcrumb Section -->
+
+<section class="breadcrumb-figma-section" style="background-image: url('./assets/images/shop/products/Breadcrumbs.png');">
+  <div class="container h-100 d-flex align-items-center">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0 custom-breadcrumb">
+        <li class="breadcrumb-item">
+          <a href="./index.html" title="Home">
+            <i class="bi bi-house-door"></i>
+          </a>
+        </li>
+        <li class="breadcrumb-item"><a href="#" id="bcCategories">Categories</a></li>
+        <li class="breadcrumb-item active" id="bcCurrentCategory" aria-current="page">Vegetables</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+<!-- Breadcrumb Section end -->
+<!-- *shop products section start -->
+<section id="shop-product">
+  <div class="container my-5">
+    
+    <!-- উপরের টুলবার (Filter বাটন, Sort By, Results Found) -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
+      <div>
+        <button class="btn shopBtn" type="button" data-bs-toggle="collapse" data-bs-target="#filterSidebar">
+          Filter
+          <span class="filter">
+            <svg width="20" height="17" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.75 4.75H8.75" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M12.75 13.75H3.75" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="4.75" cy="4.75" r="4" stroke="white" stroke-width="1.5" />
+              <circle cx="16.75" cy="13.75" r="4" stroke="white" stroke-width="1.5" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <div class="sort-by-wrapper d-flex align-items-center">
+        <label for="sortSelect" class="me-2 text-muted">Sort by:</label>
+        <select id="sortSelect" class="form-select form-select-sm sort-dropdown">
+          <option value="0" selected>Latest</option>
+          <option value="1">Price: Low to High</option>
+          <option value="2">Price: High to Low</option>
+          <option value="3">Rating</option>
+        </select>
+      </div>
+
+      <div class="results-text">
+        <span>52</span> Results Found
+      </div>
+    </div>
+
+    <!-- মূল কন্টেন্ট: বাম পাশে সাইডবার (col-lg-3) + ডান পাশে প্রোডাক্ট গ্রিড (col-lg-9) -->
+    <div class="row">
+      
+      <!-- বাম পাশের ফিল্টার সাইডবার (Figma অনুযায়ী) -->
+     <aside class="col-lg-3 collapse show" id="filterSidebar">
+  
+  <!-- ১. All Categories (Dropdown সহ) -->
+  <div class="filter-box border-bottom pb-3 mb-3">
+    <a class="filter-title d-flex justify-content-between align-items-center text-decoration-none" 
+       data-bs-toggle="collapse" href="#catCollapse" role="button" aria-expanded="true">
+      <span>All Categories</span>
+      <svg class="toggle-arrow" width="14" height="8" viewBox="0 0 14 8" fill="none">
+        <path d="M13 7L7 1L1 7" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+    
+    <div class="collapse show" id="catCollapse">
+      <ul class="list-unstyled category-list mt-3 mb-0">
+        <li>
+          <label class="custom-radio">
+            <input type="radio" name="category" > Fresh Fruit <span>(25)</span>
+          </label>
+        </li>
+        <li>
+          <label class="custom-radio">
+            <input type="radio" name="category"> Vegetables <span>(150)</span>
+          </label>
+        </li>
+        <li>
+          <label class="custom-radio">
+            <input type="radio" name="category"> Cooking <span>(54)</span>
+          </label>
+        </li>
+        <li>
+          <label class="custom-radio">
+            <input type="radio" name="category"> Snacks <span>(47)</span>
+          </label>
+        </li>
+        <li>
+          <label class="custom-radio">
+            <input type="radio" name="category"> Beverages <span>(43)</span>
+          </label>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ২. Price Range (Dropdown সহ) -->
+  <div class="filter-box border-bottom pb-3 mb-3">
+    <a class="filter-title d-flex justify-content-between align-items-center text-decoration-none" 
+       data-bs-toggle="collapse" href="#priceCollapse" role="button" aria-expanded="true">
+      <span>Price</span>
+      <svg class="toggle-arrow" width="14" height="8" viewBox="0 0 14 8" fill="none">
+        <path d="M13 7L7 1L1 7" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+    <div class="collapse show" id="priceCollapse">
+      <input type="range" class="form-range custom-range mt-3" min="50" max="1000" value="1000">
+<p class="price-text mb-0">Price: <strong>&#2547;50 — &#2547;1,000</strong></p>
+
+    </div>
+  </div>
+
+  <!-- ৩. Rating (Dropdown সহ) -->
+  <div class="filter-box border-bottom pb-3 mb-3">
+    <a class="filter-title d-flex justify-content-between align-items-center text-decoration-none" 
+       data-bs-toggle="collapse" href="#ratingCollapse" role="button" aria-expanded="true">
+      <span>Rating</span>
+      <svg class="toggle-arrow" width="14" height="8" viewBox="0 0 14 8" fill="none">
+        <path d="M13 7L7 1L1 7" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+    <div class="collapse show" id="ratingCollapse">
+      <div class="rating-list mt-3">
+        <label class="d-flex align-items-center gap-2 mb-2">
+          <input type="checkbox" class="form-check-input" >
+          <span class="stars text-warning">★★★★★</span> <small>5.0</small>
+        </label>
+        <label class="d-flex align-items-center gap-2 mb-2">
+          <input type="checkbox" class="form-check-input">
+          <span class="stars text-warning">★★★★☆</span> <small>4.0 & up</small>
+        </label>
+        <label class="d-flex align-items-center gap-2 mb-0">
+          <input type="checkbox" class="form-check-input">
+          <span class="stars text-warning">★★★☆☆</span> <small>3.0 & up</small>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ৪. Popular Tag (Dropdown সহ) -->
+  <div class="filter-box pb-3 mb-4">
+    <a class="filter-title d-flex justify-content-between align-items-center text-decoration-none" 
+       data-bs-toggle="collapse" href="#tagCollapse" role="button" aria-expanded="true">
+      <span>Popular Tag</span>
+      <svg class="toggle-arrow" width="14" height="8" viewBox="0 0 14 8" fill="none">
+        <path d="M13 7L7 1L1 7" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+    <div class="collapse show" id="tagCollapse">
+      <div class="tag-cloud d-flex flex-wrap gap-2 mt-3">
+        <span class="tag-item">Healthy</span>
+        <span class="tag-item active">Low fat</span>
+        <span class="tag-item">Vegetarian</span>
+        <span class="tag-item">Kid foods</span>
+        <span class="tag-item">Vitamins</span>
+        <span class="tag-item">Bread</span>
+        <span class="tag-item">Meat</span>
+        <span class="tag-item">Snacks</span>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- ৫. ডিসকাউন্ট ব্যানার (Figma ডিজাইন অনুযায়ী) -->
+<div class="sidebar-banner text-center rounded mb-4" style="background-image: url('./assets/images/shop/discount-banner.png');">
+  <div class="banner-content">
+    <h3 class="mb-1"><span class="highlight">79%</span> Discount</h3>
+    <p class="mb-3">on your first order</p>
+    <a href="#" class="shop-now-btn">
+      Shop Now 
+      <svg width="15" height="12" viewBox="0 0 17 14" fill="none" xmlns="http://w3.org">
+        <path d="M15.75 6.7749H0.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M9.7002 0.75L15.7502 6.774L9.7002 12.799" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+</div>
+
+<!-- ৬. Sale Products সেকশন (Figma ডিজাইন অনুযায়ী) -->
+<div class="sale-products-widget">
+  <h5 class="filter-title mb-3">Sale Products</h5>
+
+  <!-- Sale Product 1 -->
+  <a href="#" class="sale-card d-flex align-items-center gap-3 mb-3 text-decoration-none">
+    <div class="sale-img">
+      <img src="./assets/images/shop/products/red capcimum1.png" alt="Red Capsicum" class="img-fluid">
+    </div>
+    <div class="sale-info">
+      <h6 class="product-name mb-1">Red Capsicum</h6>
+      <div class="price mb-1">
+        <span class="current-price">$32.00</span>
+        <del class="old-price">$20.99</del>
+      </div>
+      <div class="rating-stars">
+        ★★★★<span class="empty-star">★</span>
+      </div>
+    </div>
+  </a>
+
+  <!-- Sale Product 2 -->
+  <a href="#" class="sale-card d-flex align-items-center gap-3 mb-3 text-decoration-none">
+    <div class="sale-img">
+      <img src="./assets/images/products/mango.png" alt="Chanise Cabbage" class="img-fluid">
+    </div>
+    <div class="sale-info">
+      <h6 class="product-name mb-1">Chanise Cabbage</h6>
+      <div class="price mb-1">
+        <span class="current-price">$24.00</span>
+        <del class="old-price">$20.99</del>
+      </div>
+      <div class="rating-stars">
+        ★★★★<span class="empty-star">★</span>
+      </div>
+    </div>
+  </a>
+
+  <!-- Sale Product 3 -->
+  <a href="#" class="sale-card d-flex align-items-center gap-3 mb-3 text-decoration-none">
+    <div class="sale-img">
+      <img src="./assets/images/shop/products/capsicum.png" alt="Green Capsicum" class="img-fluid">
+    </div>
+    <div class="sale-info">
+      <h6 class="product-name mb-1">Green Capsicum</h6>
+      <div class="price mb-1">
+        <span class="current-price">$32.00</span>
+        <del class="old-price">$20.99</del>
+      </div>
+      <div class="rating-stars">
+        ★★★★<span class="empty-star">★</span>
+      </div>
+    </div>
+  </a>
+
+</div>
+
+
+
+</aside>
+
+<!-- Right Side Product Grid -->
+<div class="products col-lg-9">
+  <div class="row g-4">
+    
+    <!-- Product Card 1 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="14.99" 
+     data-rating="4" 
+     data-tags="Healthy Vegetarian">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/potato1.png" alt="Big Potatoes" class="img-fluid front">
+            <img src="./assets/images/shop/products/potato2.png" alt="Big Potatoes" class="img-fluid back">
+          </a>
+          <div class="product-action">
+            <span class="badge-sale">Sale 50%</span>
+          </div>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Big Potatoes</a>
+          <div class="price-box">
+            <strong>৳14.99</strong> <del>&#2547;20.99</del>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+
+    
+   <!-- Product Card 2 -->
+<div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="114.99" 
+     data-rating="4" 
+    data-tags="Healthy Vegetarian">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/bokChoi.png" alt="Chanise Cabbage" class="img-fluid front">
+            <img src="./assets/images/shop/products/bokchoi2.png" alt="Chanise Cabbage" class="img-fluid back">
+          </a>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Chanise Cabbage</a>
+          <div class="price-box">
+            <strong>৳114.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 3 -->
+   <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="220.99" 
+     data-rating="4" 
+     data-tags="Healthy Vegetarian Snacks">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/corn1.png" alt="Sweet Corn" class="img-fluid front">
+            <img src="./assets/images/shop/products/corn2.png" alt="Sweet Corn" class="img-fluid back">
+          </a>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Sweet Corn</a>
+          <div class="price-box">
+            <strong>৳220.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 4 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="150.99" 
+     data-rating="4" 
+     data-tags="Healthy Vegetarian">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/eggplant.png" alt="Eggplant" class="img-fluid front">
+            <img src="./assets/images/shop/products/eggplant2.png" alt="Eggplant" class="img-fluid back">
+          </a>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Eggplant</a>
+          <div class="price-box">
+            <strong>৳150.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 5 -->
+   <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="55.99" 
+     data-rating="4" 
+     data-tags="Healthy Vegetarian">
+
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/cauliFlower.png" alt="Fresh Cauliflower" class="img-fluid front">
+            <img src="./assets/images/products/cauliFlowe2.png" alt="Fresh Cauliflower" class="img-fluid back">
+          </a>
+         <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Fresh Cauliflower</a>
+          <div class="price-box">
+            <strong>৳55.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 6 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Fresh Fruit" 
+     data-price="300.50" 
+     data-rating="5" 
+    data-tags="Healthy Snacks">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/products/appleGreen.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/products/apple3.png" alt="Green Apple" class="img-fluid back">
+          </a>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Green Apple</a>
+          <div class="price-box">
+            <strong>৳300.50</strong>
+          </div>
+          <div class="rating">
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+</div>
+
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 7 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="600.99" 
+     data-rating="4" 
+    data-tags="Vegetarian Cooking">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/capsicum.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/capcicum2.png" alt="Green Apple" class="img-fluid back">
+          </a>
+         <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Green Capsicum</a>
+          <div class="price-box">
+            <strong>৳600.99</strong>
+          </div>
+         <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 8 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item"
+     data-category="Vegetables" 
+     data-price="250.99" 
+     data-rating="4" 
+    data-tags="Vegetarian Cooking">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/greenChili.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/chili.png" alt="Green Apple" class="img-fluid back">
+          </a>
+         <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Green Chili</a>
+          <div class="price-box">
+            <strong>৳250.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 9 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="60.99" 
+     data-rating="4" 
+     data-tags="Healthy Vegetarian Vitamins">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/cucumber.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/cucumber2.png" alt="Green Apple" class="img-fluid back">
+          </a>
+         <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Green Cucumber</a>
+          <div class="price-box">
+            <strong>৳160.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 10 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item"
+     data-category="Vegetables" 
+     data-price="200.99" 
+     data-rating="4" 
+     data-tags="Healthy Vegetarian">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/lettuce.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/lettuce2.png" alt="Green Apple" class="img-fluid back">
+          </a>
+         <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Lettuce</a>
+          <div class="price-box">
+            <strong>৳200.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 11 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+     data-price="60.99" 
+     data-rating="4" 
+     data-tags="Healthy Vegetarian Vitamins">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/ladys finger1.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/ladys finger2.png" alt="Green Apple" class="img-fluid back">
+          </a>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">ladys finger</a>
+          <div class="price-box">
+            <strong>৳60.99</strong>
+          </div>
+          <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 12 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item"
+    data-category="Vegetables" 
+     data-price="300.99" 
+     data-rating="3" 
+    data-tags="Vegetarian Cooking">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/red capcimum1.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/red capcucum2.png" alt="Green Apple" class="img-fluid back">
+          </a>
+        <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">capcimum</a>
+          <div class="price-box">
+            <strong>৳300.99</strong>
+          </div>
+        <div class="rating">
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star"></i>
+  <i class="bi bi-star"></i>
+</div>
+
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 13 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+    data-price="250.99" 
+     data-rating="4" 
+   data-tags="Vegetarian Cooking">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/red chilli1.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/red chilli2.png" alt="Green Apple" class="img-fluid back">
+          </a>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">chilli</a>
+          <div class="price-box">
+            <strong>৳250.99</strong>
+          </div>
+         <div class="rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 14 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Vegetables" 
+    data-price="80.99" 
+     data-rating="3" 
+    data-tags="Vegetarian Cooking">
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/tomato.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/green tomato2.png" alt="Green Apple" class="img-fluid back">
+          </a>
+         <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">tomato</a>
+          <div class="price-box">
+            <strong>৳80.99</strong>
+          </div>
+        <div class="rating">
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star"></i>
+  <i class="bi bi-star"></i>
+</div>
+
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+     <!-- Product Card 15 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-6 product-item" 
+     data-category="Fresh Fruit" 
+     data-price="60.99" 
+     data-rating="5" 
+     data-tags="Healthy Snacks">
+
+      <div class="productCard">
+        <div class="thumnail">
+          <a href="#">
+            <img src="./assets/images/shop/products/mango.png" alt="Green Apple" class="img-fluid front">
+            <img src="./assets/images/shop/products/green mang.png" alt="Green Apple" class="img-fluid back">
+          </a>
+          <ul class="quickLinks">
+            <li><a href="#" title="Add to Wishlist"><span><i class="bi bi-heart"></i></span></a></li>
+            <li><a href="#" title="Quick View"><span><i class="bi bi-eye"></i></span></a></li>
+          </ul>
+        </div>
+        <div class="content">
+          <a href="#" class="product-title">Mango</a>
+          <div class="price-box">
+            <strong>৳60.99</strong>
+          </div>
+         <div class="rating">
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+  <i class="bi bi-star-fill"></i>
+</div>
+
+ 
+          <a href="#" class="addToCard" title="Add to Cart">
+            <span><i class="bi bi-handbag"></i></span></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Pagination Section -->
+  <nav class="mt-5">
+    <ul class="pagination justify-content-center shop-pagination">
+      <li class="page-item disabled"><a class="page-link" href="#">‹</a></li>
+      <li class="page-item "><a class="page-link" href="#">1</a></li>
+      <li class="page-item"><a class="page-link" href="#">2</a></li>
+      <li class="page-item"><a class="page-link" href="#">3</a></li>
+      <li class="page-item"><a class="page-link" href="#">4</a></li>
+      <li class="page-item"><a class="page-link" href="#">5</a></li>
+      <li class="page-item"><a class="page-link" href="#">›</a></li>
+    </ul>
+  </nav>
+</div>
+<!-- Quick View Popup Modal -->
+<div class="modal fade" id="quickViewModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header border-0 pb-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body d-flex flex-column flex-md-row align-items-center gap-4">
+        <img id="qvImage" src="" alt="Product" width="160" height="160" style="object-fit: contain;">
+        <div>
+          <h4 id="qvTitle" class="mb-2">Product Name</h4>
+          <p id="qvPrice" class="fs-5 fw-bold text-success mb-3">$0.00</p>
+          <button class="btn btn-success rounded-pill px-4" data-bs-dismiss="modal">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+    </div>
+  </div>
+</section>
+
+<!-- *shop products section end -->
+
+
+         </main>
+    
+    <!-- * main section end -->
+    <!-- * footer section start -->
+<footer>
+    <section id="footer">
+        <div class="topFooter">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <div class="footerLogo col-lg-3 col-md-4 mb-3 mb-md-0">
+                        <a href="#">
+                            <img src="./assets/images/EcobazarLogo.png" alt="EcobazarLogo">
+                        </a>
+                    </div>
+
+                    
+                    <div class="newsLetter col-lg-4 col-md-8 mb-3 mb-lg-0">
+                        <h4>Subcribe our Newsletter</h4>
+                        <p>Pellentesque eu nibh eget mauris congue mattis mattis nec tellus.</p>
+                    </div>
+
+                    
+                    <div class="footerEmail col-lg-5 col-md-12">
+                        <form class="d-flex">
+                            <input type="email" placeholder="Your email address" class="form-control">
+                            <button type="submit" class="btn btn-success">Subscribe</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Middle + Bottom Footer (Dark Green Section) -->
+        <div class="middleFooter">
+            <div class="container">
+
+                
+                <div class="middleContent">
+                    <div class="row">
+                        <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
+                            <h4 class="footerHeader">About Shopery</h4>
+                            <p class="footerPara">
+                                Morbi cursus porttitor enim lobortis molestie.
+                                Duis gravida turpis dui, eget bibendum magna congue nec.
+                            </p>
+                            <div class="contactInfo d-flex align-items-center gap-10px">
+                                <a href="tel:+12195550114">(219) 555-0114</a>
+                                <span class="or">or</span>
+                                <a href="mailto:Proxy@gmail.com">Proxy@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-2 col-sm-6 mb-4 mb-lg-0">
+                            <h4 class="footerHeader">My Account</h4>
+                            <ul class="footerLinks">
+                                <li><a href="#">My Account</a></li>
+                                <li><a href="#">Order History</a></li>
+                                <li><a href="#" class="white-link">Shopping Cart</a></li>
+
+                                <li><a href="#">Wishlist</a></li>
+                                <li><a href="#">Settings</a></li>
+                            </ul>
+                        </div>
+
+                        
+                        <div class="col-lg-2 col-sm-6 mb-4 mb-lg-0">
+                            <h4 class="footerHeader">Helps</h4>
+                            <ul class=" footerLinks">
+                                <li><a href="#">Contact</a></li>
+                                <li><a href="#">Faqs</a></li>
+                                <li><a href="#">Terms & Condition</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+
+                       
+                        <div class="col-lg-2 col-sm-6 mb-4 mb-lg-0">
+                            <h4 class="footerHeader">Proxy</h4>
+                            <ul class=" footerLinks">
+                                <li><a href="#">About</a></li>
+                                <li><a href="#">Shop</a></li>
+                                <li><a href="#">Product</a></li>
+                                <li><a href="#">Products Details</a></li>
+                                <li><a href="#">Track Order</a></li>
+                            </ul>
+                        </div>
+
+                        
+                        <div class="col-lg-3 col-sm-6">
+                            <h4 class="footerHeader">Instagram</h4>
+                            <div class="instagram-grid mb-5">
+                                <img src="./assets/images/instagram/Image1.png" alt="insta">
+                                <img src="./assets/images/instagram/Image2.png" alt="insta">
+                                <img src="./assets/images/instagram/Image3.png" alt="insta">
+                                <img src="./assets/images/instagram/Image4.png" alt="insta">
+                                <img src="./assets/images/instagram/Image5.png" alt="insta">
+                                <img src="./assets/images/instagram/Image6.png" alt="insta">
+                                <img src="./assets/images/instagram/Image7.png" alt="insta">
+                                <img src="./assets/images/instagram/Image8.png" alt="insta">
+                            </div>
+                           
+
+                        </div>
+
+                    </div>
+                </div>
+
+                
+<div class="bottomFooter py-3">
+    <div class="row align-items-center">
+        
+        
+        <div class="col-lg-4 col-md-6 d-flex justify-content-center justify-content-md-start mb-3 mb-md-0">
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+
+        
+        
+<div class="col-lg-4 col-md-6 text-center mb-3 mb-md-0">
+    <p class="mb-0">Shopery eCommerce © <span id="copyright-year">2025</span>. All Rights Reserved</p>
+</div>
+
+
+       
+        <div class="col-lg-4 col-md-12 text-center text-lg-end">
+            <div class="payment-methods">
+                <img src="./assets/images/instagram/Payment Method.png" alt="Secure Payment">
+            </div>
+        </div>
+
+    </div>
+</div>
+
+            </div>
+        </div>
+
+    </section>
+</footer>
+
+    <!-- * footer section end -->
+
+    <!-- *js link start -->
+
+
+    <script src="./assets/js/jquery-3.7.1.min.js" ></script>
+     <script src="./assets/js/slick.min.js"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/venobox/1.9.3/venobox.min.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/app.js"></script>
+    <script src="./assets/js/shop.js"></script>
+    <!-- *js link end -->
+  </body>
+</html>
